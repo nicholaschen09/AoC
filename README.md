@@ -1,4 +1,4 @@
-# Advent of Code 2027
+# Advent of Code
 
 My Python solutions for Advent of Code:
 
